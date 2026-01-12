@@ -35,6 +35,73 @@ A fully simulated dataset representing a hypothetical $500 grant distribution.
 - **y2:** Absolute ($) income change
 - **y3:** Percentage income change 
 
-**NOTE:** This dataset is **synthetic**. It is intended for educational purposes only and is not suitable for empirical research. See `DATA_LICENSE.txt` for license and disclaimer.
+**NOTE:** This dataset is **synthetic**. It is intended for educational purposes only and is not suitable for empirical research. See [`DATA_LICENSE.txt`](`DATA_LICENSE.txt`) for license and disclaimer.
 
+### **2. [`code/hetero_simulation.py`]( `code/hetero_simulation.py`)**
+
+Code to generate the simulated dataset. The simulation encodes:
+- Random treatment assignment, no targeting, no compliance issue and no spillover.
+- The average treatment effect exists but is modest and misleading. Control group’s outcomes evolve naturally with noise. Small growth or stagnation depending on type. 
+- Heterogeneous effects are stark and narratively clear. Treatment does not increase mean outcomes much (minimal mean effect) for farmers whereas direct multiplicative effect for shopkeepers. 
+
+### **3. [`code/visualisation.py`](`code/visualisation.py`)**
+
+Python script creating visualisations: 
+- Bar diagram showing the overall treatment effect and effect by entrepreneur type (farmer vs shopkeeper). 
+- Density plot showing income for farmers and shopkeeper. 
+- Slop chart depicting the rate of change of income
+- Box plot illustrating heterogeneity through percentage change in income. 
+
+### **4. [`supplementary_file.pdf`](`supplementary_file.pdf`)**
+
+The file contains results for:
+- Covariate balance check (using t-test and Standarised Mean Difference)
+- Average Treatment Effect and Heterogeneity Analysis 
+- Test of Heterogeneity
+The results are not included in the blog post. The results are for realism and educational reuse. 
+
+### **5. [`DATA_LICENSE.txt`](`DATA_LICENSE.txt`)**
+The dataset is released under **CC BY-NC 4.0** and includes a full disclaimer stating that the data is simulated and unsuitable for empirical research.
+
+### **6. [`LICENSE`](`LICENSE`)**
+MIT License for code. You may reuse or modify the **code** for any purpose.
+
+---
+## Getting Started 
+
+### Requirements 
+This project requires **Python 3.10 ** or later and the following libraries:
+- `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy.stats`
+
+### Quick Start
+1. download or clone this repository
+2. Ensure the dataset [`heterogeneity_data.csv`](`heterogeneity_data.csv`) is in the same folder as the scripts.
+3. Run [`code/visualisation.py`](`code/visualisation.py`) to reproduce the blog's figures:
+
+---
+## Important Disclaimer
+
+The dataset in this repository is **fictional** and generated solely for demonstration.  
+It must **NOT** be used for research, publication, evaluation, or policy analysis.
+
+---
+## About the Project
+This project is part of the blog series **The Human Architecture of Development**, which explores how economic imagination and mechanism design can create more flexible, human-centric policies.
+
+**Read the full story here:** https://binayachalise.com.np/2026/01/03/260103
+
+---
+## Learn More
+Blog Title ((TBD)
+Blog URL (TBD) 
+
+---
+## Citation
+If you use this repository in your teaching or presentations, please cite:
+
+Chalise, B. (2026). *Two Lines, One Number: The Trap of the Average in Development Policy*. GitHub Repository. Available at: https://github.com/Binaya40/trap-of-the-average 
+
+---
+## Contact
+Feel free to open an **Issue** if you find bugs in the code or contact the author. 
 
