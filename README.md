@@ -37,7 +37,7 @@ A fully simulated dataset representing a hypothetical $500 grant distribution.
 
 **NOTE:** This dataset is **synthetic**. It is intended for educational purposes only and is not suitable for empirical research. See [`DATA_LICENSE.txt`](`DATA_LICENSE.txt`) for license and disclaimer.
 
-### **2. [`code/hetero_simulation.py`]( `code/hetero_simulation.py`)**
+### **2. [`code/hetero_simulation.py`](`code/hetero_simulation.py`)**
 
 Code to generate the simulated dataset. The simulation encodes:
 - Random treatment assignment, no targeting, no compliance issue and no spillover.
