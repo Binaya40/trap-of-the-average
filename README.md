@@ -35,16 +35,16 @@ A fully simulated dataset representing a hypothetical $500 grant distribution.
 - **y2:** Absolute ($) income change
 - **y3:** Percentage income change 
 
-**NOTE:** This dataset is **synthetic**. It is intended for educational purposes only and is not suitable for empirical research. See [`DATA_LICENSE.txt`](`DATA_LICENSE.txt`) for license and disclaimer.
+**NOTE:** This dataset is **synthetic**. It is intended for educational purposes only and is not suitable for empirical research. See [`DATA_LICENSE.txt`](DATA_LICENSE.txt) for license and disclaimer.
 
-### **2. [`code/hetero_simulation.py`](`code/hetero_simulation.py`)**
+### **2. [`code/hetero_simulation.py`](code/hetero_simulation.py)**
 
 Code to generate the simulated dataset. The simulation encodes:
 - Random treatment assignment, no targeting, no compliance issue and no spillover.
 - The average treatment effect exists but is modest and misleading. Control group’s outcomes evolve naturally with noise. Small growth or stagnation depending on type. 
 - Heterogeneous effects are stark and narratively clear. Treatment does not increase mean outcomes much (minimal mean effect) for farmers whereas direct multiplicative effect for shopkeepers. 
 
-### **3. [`code/visualisation.py`](`code/visualisation.py`)**
+### **3. [`code/visualisation.py`](code/visualisation.py)**
 
 Python script creating visualisations: 
 - Bar diagram showing the overall treatment effect and effect by entrepreneur type (farmer vs shopkeeper). 
@@ -52,7 +52,7 @@ Python script creating visualisations:
 - Slop chart depicting the rate of change of income
 - Box plot illustrating heterogeneity through percentage change in income. 
 
-### **4. [`supplementary_file.pdf`](`supplementary_file.pdf`)**
+### **4. [`supplementary_file.pdf`](supplementary_file.pdf)**
 
 The file contains results for:
 - Covariate balance check (using t-test and Standarised Mean Difference)
@@ -60,10 +60,10 @@ The file contains results for:
 - Test of Heterogeneity
 The results are not included in the blog post. The results are for realism and educational reuse. 
 
-### **5. [`DATA_LICENSE.txt`](`DATA_LICENSE.txt`)**
+### **5. [`DATA_LICENSE.txt`](DATA_LICENSE.txt)**
 The dataset is released under **CC BY-NC 4.0** and includes a full disclaimer stating that the data is simulated and unsuitable for empirical research.
 
-### **6. [`LICENSE`](`LICENSE`)**
+### **6. [`LICENSE`](LICENSE)**
 MIT License for code. You may reuse or modify the **code** for any purpose.
 
 ---
@@ -75,8 +75,8 @@ This project requires **Python 3.10 ** or later and the following libraries:
 
 ### Quick Start
 1. download or clone this repository
-2. Ensure the dataset [`heterogeneity_data.csv`](`heterogeneity_data.csv`) is in the same folder as the scripts.
-3. Run [`code/visualisation.py`](`code/visualisation.py`) to reproduce the blog's figures:
+2. Ensure the dataset [`heterogeneity_data.csv`](heterogeneity_data.csv) is in the same folder as the scripts.
+3. Run [`code/visualisation.py`](code/visualisation.py) to reproduce the blog's figures:
 
 ---
 ## Important Disclaimer
