@@ -1,2 +1,5 @@
-# trap-of-the-average
-Simulated data and Python code to illustrates Heterogeneous Treatment Effects in development policy by looking beyond the average impact of a $500 grant on two different types of entrepreneurs: a subsistence farmer (Mina) and a tea shop owner (Sarita).
+# Two Lines, One Number: The Trap of the Average in Development Policy
+This repository contains the simulated dataset and Python code used to illustrate the concept of **Heterogeneous Treatment Effects** through the stories of two sisters in a Nepali village: Mina (a subsistence farmer) and Sarita (a tea shop owner).
+---
+
+---
