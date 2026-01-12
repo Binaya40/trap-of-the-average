@@ -48,6 +48,7 @@ Recommended Attribution
 If you use this dataset in a presentation or educational material, 
 please attribute as follows:
 Chalise, B. (2026). Two Lines, One Number: The Trap of the Average 
-in Development Policy. GitHub Repository. Available at: 
+in Development Policy. GitHub Repository. Available at: https://github.com/Binaya40/trap-of-the-average 
+
 
 ===========================================================
