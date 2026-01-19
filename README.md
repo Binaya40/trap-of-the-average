@@ -21,7 +21,7 @@ This resource is designed for:
 
 ### **1. [`heterogeneity_data.csv`](heterogeneity_data.csv)**
 
-A fully simulated dataset representing a hypothetical $500 grant distribution.
+A fully simulated dataset representing a hypothetical $1,000 one time invesment grant distribution.
 
 - **id:** Unique identifier
 - **x1:** Entrepreneur type (1 = Farmer, 0 = Shopkeeper)
@@ -29,7 +29,7 @@ A fully simulated dataset representing a hypothetical $500 grant distribution.
 - **x3:** Electricity access (1= Yes, 0 = No)
 - **x4:** Gender (1 = Female, 0 = Male)
 - **x5:** Number of dependents 
-- **t:** Treatment assignment (1 = Received $500 grant, 0 = Control)
+- **t:** Treatment assignment (1 = Received $1,000 grant, 0 = Control)
 - **y0:** Monthly business income ($) 6 months before the treatment
 - **y1:** Monthly business income ($) 6 months after the treatment
 - **y2:** Absolute ($) income change
@@ -88,12 +88,11 @@ It must **NOT** be used for research, publication, evaluation, or policy analysi
 ## About the Project
 This project is part of the blog series **The Human Architecture of Development**, which explores how economic imagination and mechanism design can create more flexible, human-centric policies.
 
-**Read the full story here:** https://binayachalise.com.np/2026/01/03/260103
+**Read the full story here:** https://binayachalise.com.np/season-2
 
 ---
 ## Learn More
-Blog Title ((TBD)
-Blog URL (TBD) 
+The Myths of the Average Person: One Number, Two Economic Lives. https://binayachalise.com.np/260126 
 
 ---
 ## Citation
