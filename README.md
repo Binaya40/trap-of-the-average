@@ -5,7 +5,7 @@ This repository contains the simulated dataset and Python code used to illustrat
 ---
 ## Purpose of the Repository
 
-This repository demonstrates how the **Average Treatment Effect (ATE)** can mask starkly different human realities. In this simulation, a $500 grant is distributed to entrepreneurs:
+This repository demonstrates how the **Average Treatment Effect (ATE)** can mask starkly different human realities. In this simulation, a $1,000 investment grant is distributed to entrepreneurs:
 
 - The **Average View:** Shows a modest, positive return on investment across the board.
 - The **Reality:** The grant acts as a catalyst for growth for some (*Sarita*), while providing vital debt relief and stability for others (*Mina*). 
