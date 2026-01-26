@@ -92,7 +92,7 @@ This project is part of the blog series **The Human Architecture of Development*
 
 ---
 ## Learn More
-The Myths of the Average Person: One Number, Two Economic Lives. https://binayachalise.com.np/260126 
+The Myths of the Average Person: One Number, Two Economic Lives. https://binayachalise.com.np/260125-p1 
 
 ---
 ## Citation
