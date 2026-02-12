@@ -70,7 +70,7 @@ MIT License for code. You may reuse or modify the **code** for any purpose.
 ## Getting Started 
 
 ### Requirements 
-This project requires **Python 3.10 ** or later and the following libraries:
+This project requires **Python 3.10** or later and the following libraries:
 - `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy.stats`
 
 ### Quick Start
